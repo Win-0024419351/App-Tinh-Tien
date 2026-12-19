@@ -1,0 +1,16 @@
+{
+  "name": "Tính tiền lời",
+  "short_name": "Tiền lời",
+  "description": "Tính tiền lời theo tháng từ ngày bắt đầu đến ngày kết thúc",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0E3B34",
+  "theme_color": "#0E3B34",
+  "lang": "vi",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
