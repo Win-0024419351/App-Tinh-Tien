@@ -1,7 +1,7 @@
 {
-  "name": "Tính tiền lời",
-  "short_name": "Tiền lời",
-  "description": "Tính tiền lời theo tháng từ ngày bắt đầu đến ngày kết thúc",
+  "name": "Tính tiền tất cả",
+  "short_name": "Tính tiền tất cả",
+  "description": "Tính tiền tất cả từ ngày bắt đầu đến ngày kết thúc",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
