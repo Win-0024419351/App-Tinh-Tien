@@ -1,5 +1,5 @@
 // Đổi số phiên bản mỗi khi sửa code để máy người dùng tải bản mới
-const CACHE = 'tien-loi-v3';
+const CACHE = 'tien-loi-v4';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
